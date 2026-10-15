@@ -18,6 +18,7 @@ Cisneros R, Gonzalez M, Brown P, Schweizer D. Soda consumption and hospital admi
 This code was developed collaboratively with my EPIDEM207 group:Rebekah Jung, Sofia Valenzuela, Sathvika Musuvathy.
 
 **Created by**
-Sukrity Ohja
-E-MAIL
+Sukrity Ojha
+
+*E-MAIL*
 sukrityojha@g.ucla.edu
