@@ -7,7 +7,8 @@ This is a group assignment for EPIDEM207 where we reproduced findings from the p
 **Project Outputs**
 After reading the paper, cleaning the data, and implementing the inclusion and exclusion criteria, we reproduced the following Tables:
 
-Table 1: Selected characteristics of adult asthmatics in the adult public use file og the 2011-2012 California Health Interview Survey(CHIS)
+Table 1: Selected characteristics of adult asthmatics in the adult public use file of the 2011-2012 California Health Interview Survey(CHIS)
+
 Table 2: Associations between consumption of soda and asthma-related overnight hospital admission among California adult asthmatics
  
 **Paper Reproduced**
