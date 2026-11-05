@@ -10,7 +10,7 @@ Among California adults aged 18–29, is low household income (<200% of the fede
 - Table 2: Crude and adjusted odds ratios for the association between low household income and current non-cigarette tobacco/nicotine product use
 - DAG: Directed acyclic graph used to identify the adjustment set
 
-#Assignment 1: Reproducing Published CHIS Findings**
+#Assignment 1: Reproducing Published CHIS Findings
 
 #Project description:
 This is a group assignment for EPIDEM207 where we reproduced findings from the paper "Soda Consumption and Hospital Admissions among Californian Adults with Asthma" (Cisneros et al., 2017). This paper used CHIS data from 2011 and 2012.
