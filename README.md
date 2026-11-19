@@ -3,7 +3,7 @@
 **Fall 2026 | UCLA Fielding School of Public Health**
 
 ---
-## Project Description
+## Assignment 3: Project Description
 This individual replication attempts to reproduce Tables 1 and 2 from
 another group's Assignment 2 report on the association between doctor
 visits and emergency room (ER) use among California adults.
