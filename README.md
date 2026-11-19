@@ -3,6 +3,35 @@
 **Fall 2026 | UCLA Fielding School of Public Health**
 
 ---
+## Project Description
+This individual replication attempts to reproduce Tables 1 and 2 from
+another group's Assignment 2 report on the association between doctor
+visits and emergency room (ER) use among California adults.
+
+## Research Question
+Among California adults, was having a doctor's visit in the past 12 months
+associated with having an ER visit in the same period? The original report
+also examined reasons for ER use by doctor visit status.
+
+## Data
+CHIS 2025 Adult Public Use File.
+
+## Methods
+SAS 9.4. Survey-weighted analyses using the final adult weight (RAKEDW0)
+and 80 jackknife replicate weights (RAKEDW1-RAKEDW80). Adjusted models
+include age, insurance, general health, poverty level, and chronic risk factors.
+
+## What was reproduced
+- Table 1 (overall and stratified by doctor visit): reproduced
+- Table 2 crude and adjusted ORs for any ER visit: reproduced
+
+## How to run
+1. Put the CHIS files in one folder (adult25.sas7bdat, ADULT_PROC_FORMAT.SAS,
+   ADULT_LABEL.SAS, ADULT_FORMAT.SAS).
+2. Edit the `%LET path = ...;` line at the top of the script.
+3. Run the script in order.
+
+---
 
 ## Assignment 2: Low Income and Non-Cigarette Tobacco/Nicotine Product Use Among California Young Adults
 
