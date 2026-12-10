@@ -2,6 +2,38 @@
 # EPIDEM207: Reproducibility in Epidemiologic Research
 **Fall 2026 | UCLA Fielding School of Public Health**
 
+## Assignment 4: Revision of Assignment 2
+
+### Project Description
+This assignment revises Assignment 2 based on peer feedback
+and replication efforts to improve the clarity, transparency,
+and reproducibility of our original analysis.
+
+### Summary of Revisions
+Based on feedback received from Group 1, we made the following
+revisions:
+
+- Clarified the rationale for using 200% of the federal
+  poverty level (FPL) as the exposure cutoff.
+- Provided justification for adjusting for survey year in
+  the regression model.
+- Expanded descriptions of variable recoding for race/ethnicity,
+  educational attainment, adverse childhood experiences (ACEs),
+  and occupation.
+- Clarified the rationale for collapsing variable categories
+  to address small cell sizes and improve estimate stability.
+- Updated the codebook to include the derived primary outcome
+  and other recoded variables used in the analysis.
+
+All suggestions received from Group 1 were incorporated
+into the revised assignment.
+
+### Final SAS Code
+The final SAS code is available in the Assignment 4 folder,
+along with a README describing the revisions and analytical
+approach.
+
+---
 ---
 ## Assignment 3: Project Description
 This individual replication attempts to reproduce Tables 1 and 2 from
